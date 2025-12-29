@@ -1,0 +1,490 @@
+OBJECT Query 50100 PBI Total Salary and TDS C
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/04/18;
+    Time=[ 7:56:47 PM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+    OnBeforeOpen=BEGIN
+                   CurrQuery.SETFILTER(Salary_Statement_Code, UPPERCASE(FORMAT(TODAY,0,'<Month Text>')));
+                   //MESSAGE(UPPERCASE(FORMAT(CALCDATE('-1M',TODAY),0,'<Month Text>')));
+                   MESSAGE(CurrQuery.GETFILTERS);
+                 END;
+
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 2   ;1   ;Column  ;                    ;
+               DataSource=Employee Job Status Code }
+
+    { 3   ;1   ;DataItem;                    ;
+               DataItemTable=Table50012;
+               DataItemLink=Employee No.=Employee."No." }
+
+    { 6   ;2   ;Column  ;                    ;
+               DataSource=Salary Statement Code }
+
+    { 4   ;2   ;Column  ;                    ;
+               DataSource=TDS;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 7   ;2   ;Column  ;                    ;
+               DataSource=VAT;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 5   ;2   ;Column  ;                    ;
+               DataSource=Net Salary;
+               MethodType=Totals;
+               Method=Sum }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50101 PBI Total Salary and TDS P
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/04/18;
+    Time=[ 8:00:21 PM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+    OnBeforeOpen=BEGIN
+                   CurrQuery.SETFILTER(Salary_Statement_Code, UPPERCASE(FORMAT(CALCDATE('-1M',TODAY),0,'<Month Text>')));
+                   //MESSAGE(UPPERCASE(FORMAT(CALCDATE('-1M',TODAY),0,'<Month Text>')));
+                   MESSAGE(CurrQuery.GETFILTERS);
+                 END;
+
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 2   ;1   ;Column  ;                    ;
+               DataSource=Employee Job Status Code }
+
+    { 3   ;1   ;DataItem;                    ;
+               DataItemTable=Table50012;
+               DataItemLink=Employee No.=Employee."No." }
+
+    { 6   ;2   ;Column  ;                    ;
+               DataSource=Salary Statement Code }
+
+    { 4   ;2   ;Column  ;                    ;
+               DataSource=TDS;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 7   ;2   ;Column  ;                    ;
+               DataSource=VAT;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 5   ;2   ;Column  ;                    ;
+               DataSource=Net Salary;
+               MethodType=Totals;
+               Method=Sum }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50103 PBI Monthly Leave Taken P
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/04/18;
+    Time=[ 8:04:51 PM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+    TopNumberOfRows=5;
+    OrderBy=Sum_Quantity=Descending;
+    OnBeforeOpen=VAR
+                   MonthName@1000 : Integer;
+                   ReportType@1001 : Text;
+                   Date1@1002 : Date;
+                 BEGIN
+                   //Getting previous month
+                   Date1 := CALCDATE('-1M',TODAY);
+                   //Passing month in the query
+                   CurrQuery.SETFILTER(Month_From_Date, FORMAT(Date1,0,'<Month>'));
+                   //MESSAGE(FORMAT(Date1));
+                   MESSAGE(CurrQuery.GETFILTERS);
+                 END;
+
+  }
+  ELEMENTS
+  {
+    { 4   ;0   ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 6   ;1   ;Column  ;                    ;
+               DataSource=First Name }
+
+    { 7   ;1   ;Column  ;                    ;
+               DataSource=Last Name }
+
+    { 1   ;1   ;DataItem;                    ;
+               DataItemTable=Table50036;
+               DataItemLink=Employee No.=Employee."No." }
+
+    { 3   ;2   ;Column  ;                    ;
+               DataSource=From Date;
+               MethodType=Date;
+               Method=Month }
+
+    { 2   ;2   ;Column  ;                    ;
+               DataSource=Employee No. }
+
+    { 5   ;2   ;Column  ;                    ;
+               DataSource=Quantity;
+               MethodType=Totals;
+               Method=Sum }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50104 PBI Monthly Leave Taken C
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/04/18;
+    Time=[ 8:04:18 PM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+    TopNumberOfRows=5;
+    OrderBy=Sum_Quantity=Descending;
+    OnBeforeOpen=VAR
+                   MonthName@1000 : Integer;
+                   ReportType@1001 : Text;
+                   Date1@1002 : Date;
+                 BEGIN
+                   //Getting previous month
+                   //Date1 := CALCDATE('-1M',TODAY);
+                   //Passing month in the query
+                   CurrQuery.SETFILTER(Month_From_Date, FORMAT(TODAY,0,'<Month>'));
+                   //MESSAGE(FORMAT(Date1));
+                   MESSAGE(CurrQuery.GETFILTERS);
+                 END;
+
+  }
+  ELEMENTS
+  {
+    { 4   ;0   ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 6   ;1   ;Column  ;                    ;
+               DataSource=First Name }
+
+    { 7   ;1   ;Column  ;                    ;
+               DataSource=Last Name }
+
+    { 1   ;1   ;DataItem;                    ;
+               DataItemTable=Table50036;
+               DataItemLink=Employee No.=Employee."No." }
+
+    { 3   ;2   ;Column  ;                    ;
+               DataSource=From Date;
+               MethodType=Date;
+               Method=Month }
+
+    { 2   ;2   ;Column  ;                    ;
+               DataSource=Employee No. }
+
+    { 5   ;2   ;Column  ;                    ;
+               DataSource=Quantity;
+               MethodType=Totals;
+               Method=Sum }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50120 PBI Employee Perf Summary
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/08/18;
+    Time=11:06:58 PM;
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table50038 }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Score;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 2   ;1   ;Column  ;                    ;
+               DataSource=Employee No. }
+
+    { 4   ;1   ;Column  ;                    ;
+               DataSource=Year }
+
+    { 5   ;1   ;DataItem;                    ;
+               DataItemTable=Table5200;
+               DataItemLink=No.=Employee_Performance_Entry."Employee No." }
+
+    { 6   ;2   ;Column  ;                    ;
+               DataSource=Gender }
+
+    { 7   ;2   ;Column  ;                    ;
+               DataSource=First Name }
+
+    { 8   ;2   ;Column  ;                    ;
+               DataSource=Last Name }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50121 PBI Employee Attend Summary
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/09/18;
+    Time=[ 3:28:13 PM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table50026 }
+
+    { 2   ;1   ;Column  ;                    ;
+               DataSource=Employee No. }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Attendance Date }
+
+    { 4   ;1   ;Column  ;                    ;
+               DataSource=TotalMinutes;
+               MethodType=Totals;
+               Method=Sum }
+
+    { 5   ;1   ;DataItem;                    ;
+               DataItemTable=Table5200;
+               DataItemLink=No.=Thumb_Input."Employee No." }
+
+    { 6   ;2   ;Column  ;                    ;
+               DataSource=First Name }
+
+    { 7   ;2   ;Column  ;                    ;
+               DataSource=Last Name }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50122 PBI Employee Qualif Summary
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/09/18;
+    Time=12:59:20 PM;
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table5203 }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Qualification Code }
+
+    { 4   ;1   ;Column  ;Count               ;
+               MethodType=Totals;
+               Method=Count }
+
+    { 2   ;1   ;DataItem;                    ;
+               DataItemTable=Table5200;
+               DataItemLink=No.=Employee_Qualification."Employee No." }
+
+    { 5   ;2   ;Column  ;                    ;
+               DataSource=Gender }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50125 PBI Total Employee by Gender
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/10/18;
+    Time=[ 1:03:03 AM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 2   ;1   ;Column  ;                    ;
+               MethodType=Totals;
+               Method=Count }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Gender }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50126 PBI Total Employee by Dept
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/10/18;
+    Time=[ 1:06:41 AM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table5200 }
+
+    { 2   ;1   ;Column  ;                    ;
+               MethodType=Totals;
+               Method=Count }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Department }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+
+OBJECT Query 50130 PBI Yearly Leave Taken
+{
+  OBJECT-PROPERTIES
+  {
+    Date=12/13/18;
+    Time=[ 1:29:14 AM];
+    Modified=Yes;
+    Version List=;
+  }
+  PROPERTIES
+  {
+    TopNumberOfRows=5;
+    OrderBy=Sum_Leave_Taken=Descending;
+  }
+  ELEMENTS
+  {
+    { 1   ;    ;DataItem;                    ;
+               DataItemTable=Table50035 }
+
+    { 3   ;1   ;Column  ;                    ;
+               DataSource=Year }
+
+    { 2   ;1   ;Column  ;                    ;
+               DataSource=Emoloyee No. }
+
+    { 4   ;1   ;Column  ;                    ;
+               DataSource=Employee First Name }
+
+    { 6   ;1   ;Column  ;                    ;
+               DataSource=Employee Last Name }
+
+    { 5   ;1   ;Column  ;                    ;
+               DataSource=Leave Taken;
+               MethodType=Totals;
+               Method=Sum }
+
+  }
+  CODE
+  {
+
+    BEGIN
+    END.
+  }
+}
+

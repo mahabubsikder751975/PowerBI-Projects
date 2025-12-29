@@ -1,0 +1,11 @@
+1.Designation
+2.Department
+3.LeaveType
+4.Office Master
+5.Organogram Master
+6.Qualification
+7.Employee
+8.Employee Leave
+9.Employee Performance
+10.Employee Qualification
+11.Input Thumb

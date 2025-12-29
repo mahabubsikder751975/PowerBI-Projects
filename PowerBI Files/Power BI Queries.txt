@@ -1,0 +1,14 @@
+PerfCatg = IF(VALUE('Employee Performance Saummary'[Sum_Score]) >= 90,"Top Performer",IF((VALUE('Employee Performance Saummary'[Sum_Score]) < 90  && VALUE('Employee Performance Saummary'[Sum_Score]) >= 80), "Average Performer",IF(VALUE('Employee Performance Saummary'[Sum_Score]) < 80,"Non Performer","")))
+Average = 
+AVERAGEX(
+    DISTINCT(SELECTCOLUMNS('Employee Performance Saummary', "Gender", 'Employee Performance Saummary'[Gender],  "Sum_Score", 'Employee Performance Saummary'[Sum_Score])), 
+    [Sum_Score])
+
+IF(WEEKDAY(Date,2)=1, "Monday",
+IF(WEEKDAY(Date,2)=2, "Tuesday",
+IF(WEEKDAY(Date,2)=3, "Wednesday",
+IF(WEEKDAY(Date,2)=4, "Thursday",
+IF(WEEKDAY(Date,2)=5, "Friday",
+IF(WEEKDAY(Date,2)=6, "Saturday", "Sunday"))))))
+
+Month Name = SWITCH(Table1[MonthNumber],1,"January",2,"February",3,"March",4,"April",5,"May",6,"June",7,"July",8,"August",9,"September",10,"October",11,"November",12,"December")

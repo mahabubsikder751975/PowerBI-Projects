@@ -1,0 +1,644 @@
+﻿
+<script src="~/Scripts/jquery-1.12.3.js"></script>
+<script src="~/Scripts/MarkarCluster.js"></script>
+<script src="~/Scripts/datapaging.js"></script>
+
+@*<div id="updatePanel">
+
+</div>*@
+
+<script type="text/javascript">
+    var map;
+    var dhaka;
+    var polyZones = [];
+    var markers = [];
+    var mcOptions = { gridSize: 50, maxZoom: 13};
+    var currentPage = 1;
+    var tatalPage = 0;
+
+   $.ajaxSetup({ async: true });
+
+    var infoWindow;
+
+    var grid = {
+        bottomlat: 23.927895,
+        toplat: 23.623136,
+        leftlng: 90.282211,
+        rightlng: 90.584335,
+        parts: 100
+    }
+
+
+
+    function initMap(){
+        map = new google.maps.Map(document.getElementById('map'), {
+            center: { lat: 23.74705, lng: 90.3671072 },
+            zoom: 7,
+            gestureHandling: 'greedy'
+            //zoomControl: false
+        });
+        dhaka = new google.maps.LatLng(23.74705, 90.3671072);
+        map.setCenter(dhaka);
+        map.setMapTypeId('terrain');
+    }
+
+    var Manager = function () {
+        $mgr = this;
+        $mgr.templateReplace = function (tmpl, valueSpec) {
+            var ret = tmpl;
+            $.each(valueSpec, function (key, value) {
+                var nValue = value;
+                //if (nValue.indexOf("Please ")> -1)
+                ret = ret.replace("[$" + key + "]", nValue);
+
+            });
+            return ret;
+            //return $mgr.templateReplaceWithIconSrc(ret, valueSpec);
+        };
+
+        $mgr.loadFilter = function () {
+
+            $.ajax({
+                url: '/api/mapping/searchdef',
+                type: 'POST',
+                data: JSON.stringify({ zone: 1 }),
+                async: true,
+                contentType: "application/json;charset=utf-8",
+                success: function (data) {
+
+                    var template = $("[filter_template='true']")[0].outerHTML;
+                    var itemTemplate = $("[item_template='true']")[0].outerHTML;
+
+                    $.each(data, function (key, items) {
+                        var itemHost = $("[filters='" + key + "']");
+                        if (itemHost.length > 0) {
+                            var filterHost = $(template);
+                            filterHost.removeAttr("filter_template");
+
+                            $(itemHost[0]).append(filterHost);
+
+                            filterHost.show();
+                            $.each(items, function (index, item) {
+                                var itemHtml = $($mgr.templateReplace(itemTemplate, { scope: key, key: item.name, name: item.name }));
+                                filterHost.append(itemHtml);
+                            });
+                        }
+                    });
+                   // $("input[type='checkbox']").prop("checked", "false");
+                    $("#filter").slideDown("slow");
+                    $mgr.applyFilter(1);
+                },
+                error: function (x, y, z) {
+                    alert(x + '\n' + y + '\n' + z);
+                }
+            });
+
+
+            $mgr.applyFilter = function (pageNo) {
+
+                var query = {};
+                $("[filters]").each(function (index, element) {
+                    var arr = [];
+                    var divisionid;
+                    var ischecked;
+
+                    $(element).find("input[type='checkbox']").each(function (index2, chkbox) {
+                        //alert($(chkbox).attr("key"));
+                        //console.log([chkbox,$(chkbox).prop("checked")]);
+                        if ($(chkbox).prop("checked") == true) {
+                            arr.push(($(chkbox).attr("key")));
+                        }
+                    });
+                    query[$(element).attr("filters")] = arr;
+                });
+
+                //console.log(JSON.stringify(query));
+
+                var totcount = $("#lbltotstations");
+                var filterString =  JSON.stringify(query);
+
+                totcount.html(0);
+
+                //Create loading panel
+                var $loading = "<div class='loading'>Please wait...</div>";
+                var rad = 100;
+                $.ajax({
+                    url: '/api/mapping/search',
+                    //type: 'POST',
+                    type: 'GET',
+
+                    //data: { filterString: filterString, pageNo: pageNo },
+                    data: { filterString: filterString},
+                    //async: true,
+                    //contentType: "application/json;charset=utf-8",
+                    dataType: 'json',
+                    success: function (data) {
+                        initMap();
+                        //  Removes all markers, overlays, and polylines from the map.
+
+                         for (var i = 0; i < markers.length; i++) {
+                             $mgr.remove_circle(markers[i]);
+                         }
+
+                        // markers.length = 0;
+                        markers = [];
+
+                        if (data.length > 0) {
+                            totcount.html(data.length);
+                            $.each(data, function (index, item) {
+
+                                var fillcolor;
+
+                                if (item.name == "APSCL")
+                                 {
+                                  fillcolor = '#EB7140';
+                                 }
+                                if (item.name == "BPDB")
+                                 {
+                                    fillcolor = '#D0499A';
+                                 }
+
+                                 if (item.name == "BREB")
+                                 {
+                                    fillcolor = '#5182A1';
+                                 }
+
+                                 if (item.fuel == "CPGCBL")
+                                 {
+                                    fillcolor = '#EE1D25';
+                                 }
+
+                                 if (item.fuel == "DESCO")
+                                 {
+                                    fillcolor = '#8D8D8D';
+                                 }
+
+                                if (item.fuel == "DPDC")
+                                 {
+                                    fillcolor = '#C2B349';
+                                 }
+
+                                if (item.fuel == "EGCB")
+                                 {
+                                    fillcolor = '#FFFF00';
+                                 }
+
+                               var marker = new google.maps.Marker({
+                                    position: { lat: parseFloat(item.lat), lng: parseFloat(item.long) },
+                                    title: item.name,
+                                    animation: google.maps.Animation.DROP,
+                                    icon: { url: "http://maps.google.com/mapfiles/ms/icons/orange-dot.png"},
+                                    map: map
+                                    //icon: {
+                                    //        path: google.maps.SymbolPath.CIRCLE,
+                                    //        scale: 8,
+                                    //        fillColor: fillcolor,
+                                    //        fillOpacity: 1.0,
+                                    //        strokeColor: fillcolor,
+                                    //        strokeOpacity: 1.0
+                                    //        //strokeWeight: Math.sqrt(item.installedcapacity)/100 * 100
+                                    //     }
+                                });
+
+
+                                    //var marker = new google.maps.Marker({
+                                    //position:  { lat: parseFloat(item.lat), lng: parseFloat(item.long) },
+                                    //title: item.addr,
+                                    //}),
+                                    //circle = new google.maps.Circle({
+                                    //strokeColor: fillcolor,
+                                    //strokeOpacity: .05,
+                                    //strokeWeight:  2,
+                                    //fillColor: fillcolor,
+                                    //fillOpacity: .5,
+                                    //map: map,
+                                    ////center: { lat: parseFloat(item.lat), lng: parseFloat(item.long) },
+                                    //radius: Math.sqrt(item.installedcapacity) * 100,
+                                    //size: 5
+                                    //});
+                                    //circle.bindTo('center', marker, 'position');
+                                    //circle.bindTo('map', marker, 'map');
+                                    //marker.setVisible(false);
+
+                                    markers.push(marker);
+
+
+
+
+                            //var contents = '<div id="iw-container">' +
+                            //  '<div class="iw-title text-center">Station Name-' + item.name + '</div>' +
+                            //  '<div class="iw-subTitle" >Address : ' +
+                            //  '<p class="iw-subTitle-content" >' + item.addr + '</p></div>' +
+                            //  '<div class="iw-subTitle">Fuel : ' +
+                            //  '<p class="iw-subTitle-content">' + item.fuel + '</p></div>' +
+                            //  '<div class="iw-subTitle">Producer : ' +
+                            //  '<p class="iw-subTitle-content">' + item.producer + '</p></div>' +
+                            //  '<div class="iw-subTitle">InstalledCapacity :' +
+                            //  '<p class="iw-subTitle-content">' + item.installedcapacity + '</p></div>' +
+                            //  '<div class="iw-subTitle">PresentCapacity: ' +
+                            //  '<p class="iw-subTitle-content">' + item.presentcapacity + '</p></div>' +
+                            //  '<div class="iw-subTitle">ActualGenerationDayPeak: ' +
+                            //  '<p class="iw-subTitle-content">' + item.actualgenerationdaypeak + '</p></div>' +
+                            //  '<div class="iw-subTitle">ActualGenerationEvPeak: ' +
+                            //  '<p class="iw-subTitle-content">' + item.actualgenerationevpeak + '</p></div>' +
+                            //  '<div class="iw-subTitle">ForcastedAvailableGenDayPeak: ' +
+                            //  '<p class="iw-subTitle-content">' + item.forcastedavailablegendaypeak + '</p></div>' +
+                            //  '<div class="iw-subTitle">ForcastedAvailableGenEvPeak: ' +
+                            //  '<p class="iw-subTitle-content">' + item.forcastedavailablegenevpeak + '</p></div>' +
+                            //  '<div class="iw-subTitle">EvPeakGenShortageFuelLimit: ' +
+                            //  '<p class="iw-subTitle-content">' + item.evpeakgenshortagefuellimit + '</p></div>' +
+                            //  '<div class="iw-subTitle">EvPeakGenShortageSDMCProblem: ' +
+                            //  '<p class="iw-subTitle-content">' + item.evpeakgenshortagesdmcproblem + '</p></div>' +
+                            // '</div>' +
+                            // '<div class="iw-bottom-gradient">' +
+                            //  '<a href=' + item.trendurl + ' id=link>Trend in Daily Power Generation</a>' +
+                            //  '</div>' +
+                            // '</div>';
+
+
+
+
+
+                                var infoWindow = new google.maps.InfoWindow({
+                                    content: item.contents,
+                                    maxWidth: 392,
+                                    position: { lat: parseFloat(item.lat), lng: parseFloat(item.long) }
+                                });
+                                //google.maps.event.addListener(circle, "click", function () {
+                                 //   infoWindow.open(map);
+                                 //   //infoWindow.open(map, marker);
+                                //});
+                                google.maps.event.addListener(marker, "click", function () {
+                                   infoWindow.open(map);
+                               //    // infoWindow.open(map, marker);
+                                });
+
+                            });
+
+                            //$mgr.markerCluster = new MarkerClusterer(map, markers, mcOptions);
+
+                            tatalPage = parseInt(data.TotalPage);
+                           // console.log(markers.length);
+                        }
+
+                    },
+                    error: function () {
+                        alert('Error! Please try again.');
+                    }
+                }).done(function () {
+                    //removing loading panel after ajax call complete
+                   // $loading.remove();
+                });
+
+            }
+
+            $mgr.removeMarkers = function () {
+                //Removes all markers, overlays, and polylines from the map.
+                //$mgr.markerCluster.removeMarkers(markers, false);
+                //Sets the map on all markers in the array.
+                for (var i = 0; i < markers.length; i++) {
+                    markers[i].setMap(null);
+                }
+                google.maps.event.trigger(map, 'resize');
+            }
+
+            $mgr.remove_circle = function(circle) {
+            // remove event listers
+            //google.maps.event.clearListeners(circle, 'click_handler_name');
+            //google.maps.event.clearListeners(circle, 'drag_handler_name');
+            //circle.setRadius(0);
+            circle.setMap(null);
+            }
+
+        }
+    }
+
+    var mgr = new Manager();
+
+
+    $(function () {
+        mgr.loadFilter();
+    });
+
+    $(window).load(function () {
+        $(function () {
+            $(".dropdown-menu").on("click", "li", function (event) {
+                mgr.removeMarkers();
+                mgr.applyFilter();
+            });
+
+            var googleMapWidth = $("#map").css('width');
+            var googleMapHeight = $("#map").css('height');
+
+            $('#enter-full-screen').click(function () {
+                $("#map").css("position", 'fixed').
+                  css('top', 0).
+                  css('left', 0).
+                  css("width", '100%').
+                  css("height", '100%');
+                google.maps.event.trigger(map, 'resize');
+                map.setCenter(dhaka);
+                // Gui
+                $('#enter-full-screen').toggle();
+                $('#exit-full-screen').toggle();
+
+                return false;
+            });
+
+            $('#exit-full-screen').click(function () {
+                $("#map").css("position", 'relative').
+                css('top', 0).
+                css("width", googleMapWidth).
+                css("height", googleMapHeight);
+                google.maps.event.trigger(map, 'resize');
+                map.setCenter(dhaka);
+                // Gui
+                $('#enter-full-screen').toggle();
+                $('#exit-full-screen').toggle();
+                return false;
+            });
+        })
+
+
+
+    });
+
+
+
+    function togglePolygon(t) {
+        if (t.is(':checked')) {
+            $polygon.addPolyLine();
+        } else {
+            $polygon.removePolyLine();
+        }
+    }
+
+    //google.maps.Map.prototype.clearMarkers = function () {
+    //    for (var i = 0; i < this.markers.length; i++) {
+    //        this.markers[i].setMap(null);
+    //    }
+    //    this.markers = new Array();
+    //};
+
+</script>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAzqs_QRpbPrMr-lVvessaGoYH9uL1jgNk&callback=initMap"
+    async defer></script>
+
+
+
+
+<style>
+ 
+#exit-full-screen { 
+    z-index: 100; 
+    position: absolute; 
+    margin: 0px 0px 0px 20px;     
+    background-color: #fff; 
+    border: 1px #000 Solid; 
+    padding: 5px;    
+}
+
+.dropdown-menu li label {
+    font-weight:normal ;
+    display: block;
+    border-bottom: 1px solid silver;
+    padding: 10px;
+    -webkit-transition: all 0.2s ease-out;
+    -moz-transition: all 0.2s ease-out;
+    -o-transition: all 0.2s ease-out;
+    -ms-transition: all 0.2s ease-out;
+    transition: all 0.2s ease-out;
+}
+.dropdown-menu li label:hover {
+    background-color: #d3ecf6;
+    cursor: pointer; 
+    /*color: white;*/
+}
+   #map-canvas {
+        margin: 0;
+        padding: 0;
+        height: 400px;
+        max-width: none;
+    }
+
+    #map-canvas img {
+        max-width: none !important;
+    }
+
+    /*.gm-style-iw {
+        width: 350px !important;
+        top: 15px !important;
+        left: 0px !important;
+        background-color: #fff;
+        box-shadow: 0 1px 6px rgba(178, 178, 178, 0.6);
+        border: 1px solid rgba(72, 181, 233, 0.6);
+        border-radius: 2px 2px 10px 10px;
+        margin-left:6%;       
+    }*/
+    .gm-style-iw {        
+        width: 392px !important;
+        /* top: 15px !important; */
+        /* left: 0px !important; */
+        background-color: #fff;
+        /*box-shadow: 0 1px 6px rgba(178, 178, 178, 0.6);
+        border: 1px solid rgba(72, 181, 233, 0.6);
+        border-radius: 2px 2px 10px 10px;*/
+        margin-left: 3%;
+    }
+
+    #iw-container {
+        margin-bottom: 10px;
+        width: 350px;
+        border-width: 0px;
+    }
+
+    #iw-container .iw-title {
+        font-family: 'Open Sans Condensed', sans-serif;
+        font-size: 14px;
+        font-weight:bold;
+        font-weight: 400;
+        /*padding: 10px;*/
+        background-color: #48b5e9;
+        color: white;        
+        margin: 0;
+        border-radius: 2px 2px 0 0;
+    }
+
+    #iw-container .iw-content {
+        font-size: 24px;
+        line-height: 18px;
+        font-weight: 400;
+        margin-right: 0;
+        /*padding: 15px 5px 20px 15px;*/
+         padding: 10px 0 0 0;
+        /*max-height: 140px;*/
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .iw-content img {
+        float: right;
+        margin: 0 5px 5px 10px;
+    }
+
+    .iw-subTitle {
+        font-size: 16px;
+        font-weight: 900;        
+        /*padding: 5px 0;*/
+    }
+    .iw-subTitle-content {
+        font-size: 12px;
+        font-weight: normal;
+        margin: 0;
+        padding-right: 10px;
+        float: right;
+        Display: inline-block;
+        /*padding: 5px 0;*/
+    }
+    .iw-bottom-gradient {
+        /*position: absolute;*/
+        font-size: 20px;
+        width: 326px;
+        height: 25px;
+        bottom: 0px;
+        right: 18px;
+        background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+        background: -webkit-linear-gradient(top, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+        background: -moz-linear-gradient(top, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+        /*background: -ms-linear-gradient(top, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);*/
+    }
+
+    #updatePanel{
+        width:95%;
+        margin:0 auto;
+        position:relative;
+    }
+    .loading{
+        float:left;
+        position: absolute;
+        margin-left:50%;
+        width:200px;
+        top:100px;
+        padding:3px;
+        border:1px solid rgb(253,0,0);
+        background-color:rgb(245,245,78);
+        text-align:center;
+    }
+    span.current{
+        cursor:auto !important;
+        background-color:#6E6E6E !important;
+        color:#ffffff;
+        font-weight:bold;
+        padding:5px 10px;
+        border: 1px solid #000000;
+        margin-right:4px;
+    }
+    td.footerContent span a{
+        display:inline-block;
+        padding:3px 10px;
+        background-color:#f3f3f3;
+        margin-right:4px;
+        border:1px solid #998787;
+        cursor:pointer;
+    }
+    td.footerContent span a{
+        text-decoration:none;
+    }
+    td.footerContent{
+        text-align:right;
+    }
+
+    .dot {
+        height: 25px;
+        width: 25px;        
+        border-radius: 50%;
+        display: inline-block;
+    }
+
+</style>
+  
+        <div class="container">  
+            
+            
+            
+                @*<div style="float:right; clear:both">                    
+                    <img src="~/Images/Drains.png"/> Drains
+                    <img src="~/Images/Lights.png" /> Lights
+                    <img src="~/Images/Mosquitoes.png" /> Mosquitoes
+                    <img src="~/Images/Roads.png" /> Roads
+                    <img src="~/Images/Wastes.png" /> Wastes
+                    <img src="~/Images/IlligalOccupation.png" /> Illigal Occupation
+                    <img src="~/Images/Corruption.png" /> Corruption
+
+                    <img src="~/Images/SumIcon.png" /><label style="margin-left:5px;" id="lbltotcomplaint"></label>   
+                    <input style="margin-left:200px" type="checkbox" name="dncc-group" onclick="togglePolygon($(this));" value="dnccarea" /> Show DNCC Zones
+                    <button id="enter-full-screen" class="btn"><img src="~/Images/EnterFullScreen.png" style="width:24px;height:24px;padding:1px;" /></button>
+                                     
+                </div>*@                            
+                <div class="row">
+                    <div class="col-xs-8 col-sm-8 col-md-8 col-lg-8">
+                        <h2 style="text-align:center;float:left">Fixed Assets of Power Division Organizations</h2>
+                    </div>
+
+                    <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2 dropdown">
+                        <div class="btn btn-primary dropdown-toggle" data-toggle="dropdown" style="width:100%;"> Company <span class="caret red"></span></div>
+                        <ul class="dropdown-menu">
+                            <li filters="company" valign="top"></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2 dropdown" >
+                        <div class="btn btn-primary dropdown-toggle" data-toggle="dropdown" style="width:100%;"> Asset Type <span class="caret red"></span></div>
+                        <ul class="dropdown-menu">
+                            <li filters="division" valign="top"></li>                            
+                        </ul>                        
+                    </div>                   
+                    
+                     
+                    
+                    @*<div style="float:right; clear:both; margin-right:10px"> Company Name
+                        <span class="dot" style="background-color: #EB7140"></span> APSCL
+                        <span class="dot" style="background-color: #EE1D25"></span> BPDB
+                        <span class="dot" style="background-color: #D0499A"></span> BREB
+                        <span class="dot" style="background-color: #5182A1"></span> CPGCBL
+                        <span class="dot" style="background-color: #8D8D8D"></span> DESCO
+                        <span class="dot" style="background-color: #C2B349"></span> DPDC
+                        <span class="dot" style="background-color: #FFFF00"></span> EGCB
+                        
+                    </div>*@
+                    <label style="float:right" id="lbltotstations"></label>  
+                    <img style="float:right;margin-left:10px" src="~/Images/SumIcon.png" />
+                        <div style="display: none;">
+
+                            <div filter_template="true">
+                            </div>
+
+                            <div item_template="true">
+                                <div>
+                                    <label>
+                                        <img style="vertical-align:middle" x="$imgsrc" />
+                                        <span>
+                                            <input  type="checkbox" scope="[$scope]" key="[$key]" />
+                                            <span>
+                                                [$name]
+                                            </span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+            </div>
+    <div id="divmap" class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <div id="map" style="width:auto;height:600px;"></div>
+            </div>
+        </div>   
+    </div>
+
+        @*<div class="form-inline"></div>*@

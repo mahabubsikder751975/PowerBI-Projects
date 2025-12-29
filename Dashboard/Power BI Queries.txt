@@ -1,0 +1,5 @@
+PerfCatg = IF(VALUE('Employee Performance Saummary'[Sum_Score]) >= 90,"Top Performer",IF((VALUE('Employee Performance Saummary'[Sum_Score]) < 90  && VALUE('Employee Performance Saummary'[Sum_Score]) >= 80), "Average Performer",IF(VALUE('Employee Performance Saummary'[Sum_Score]) < 80,"Non Performer","")))
+Average = 
+AVERAGEX(
+    DISTINCT(SELECTCOLUMNS('Employee Performance Saummary', "Gender", 'Employee Performance Saummary'[Gender],  "Sum_Score", 'Employee Performance Saummary'[Sum_Score])), 
+    [Sum_Score])

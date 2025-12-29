@@ -1,0 +1,244 @@
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Cloud.config
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.dll.config
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.pdb
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Win32.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\netstandard.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.AppContext.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.Concurrent.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.NonGeneric.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.Specialized.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.EventBasedAsync.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.TypeConverter.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Console.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Data.Common.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Contracts.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Debug.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.FileVersionInfo.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Process.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.StackTrace.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Tools.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.TraceSource.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Tracing.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Drawing.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Dynamic.Runtime.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.Calendars.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.Extensions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Compression.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Compression.ZipFile.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.DriveInfo.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.Watcher.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.IsolatedStorage.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.MemoryMappedFiles.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Pipes.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.UnmanagedMemoryStream.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Expressions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Parallel.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Queryable.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Http.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.NameResolution.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.NetworkInformation.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Ping.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Requests.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Security.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Sockets.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebHeaderCollection.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebSockets.Client.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebSockets.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ObjectModel.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.Extensions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.Reader.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.ResourceManager.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.Writer.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Extensions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Handles.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.InteropServices.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Numerics.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Formatters.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Json.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Xml.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Claims.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Algorithms.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Csp.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Encoding.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Primitives.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.X509Certificates.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Principal.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.SecureString.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.Encoding.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.Encoding.Extensions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.RegularExpressions.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Overlapped.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Tasks.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Tasks.Parallel.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Thread.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.ThreadPool.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Timer.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ValueTuple.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.ReaderWriter.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XDocument.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XmlDocument.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XmlSerializer.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XPath.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XPath.XDocument.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.PowerBI.Api.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Rest.ClientRuntime.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Web.Optimization.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\WebGrease.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.IdentityModel.Clients.ActiveDirectory.xml
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Rest.ClientRuntime.xml
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.pdb
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.xml
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Web.Optimization.xml
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csproj.CoreCompileInputs.cache
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csproj.CopyComplete
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.dll
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.pdb
+C:\Users\mahab\Downloads\PowerBI-Developer-Samples (2)\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csprojAssemblyReference.cache
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Cloud.config
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.dll.config
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\PBIWebApp.pdb
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Win32.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\netstandard.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.AppContext.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.Concurrent.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.NonGeneric.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Collections.Specialized.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.EventBasedAsync.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ComponentModel.TypeConverter.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Console.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Data.Common.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Contracts.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Debug.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.FileVersionInfo.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Process.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.StackTrace.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.TextWriterTraceListener.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Tools.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.TraceSource.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Diagnostics.Tracing.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Drawing.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Dynamic.Runtime.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.Calendars.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Globalization.Extensions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Compression.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Compression.ZipFile.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.DriveInfo.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.FileSystem.Watcher.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.IsolatedStorage.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.MemoryMappedFiles.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.Pipes.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.IO.UnmanagedMemoryStream.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Expressions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Parallel.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Linq.Queryable.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Http.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.NameResolution.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.NetworkInformation.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Ping.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Requests.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Security.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.Sockets.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebHeaderCollection.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebSockets.Client.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Net.WebSockets.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ObjectModel.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.Extensions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Reflection.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.Reader.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.ResourceManager.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Resources.Writer.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.CompilerServices.VisualC.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Extensions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Handles.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.InteropServices.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Numerics.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Formatters.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Json.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Runtime.Serialization.Xml.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Claims.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Algorithms.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Csp.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Encoding.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.Primitives.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Cryptography.X509Certificates.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.Principal.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Security.SecureString.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.Encoding.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.Encoding.Extensions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Text.RegularExpressions.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Overlapped.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Tasks.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Tasks.Parallel.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Thread.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.ThreadPool.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Threading.Timer.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.ValueTuple.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.ReaderWriter.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XDocument.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XmlDocument.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XmlSerializer.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XPath.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Xml.XPath.XDocument.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.FriendlyUrls.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.PowerBI.Api.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Rest.ClientRuntime.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.ScriptManager.MSAjax.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.ScriptManager.WebForms.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Web.Infrastructure.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Web.Optimization.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\WebGrease.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.IdentityModel.Clients.ActiveDirectory.xml
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.Rest.ClientRuntime.xml
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.pdb
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Newtonsoft.Json.xml
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\System.Web.Optimization.xml
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\bin\Microsoft.AspNet.FriendlyUrls.xml
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csprojAssemblyReference.cache
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csproj.CoreCompileInputs.cache
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.csproj.CopyComplete
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.dll
+E:\EmbeddedPowerBIDashboardsWebApp\EmbeddedPowerBIDashboardsWebApp\User Owns Data\integrate-web-app\PBIWebApp\obj\Debug\PBIWebApp.pdb
